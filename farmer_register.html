@@ -30,12 +30,13 @@
         <section id="farmer" class="farmer">
             <div class="form-card">
                 <p class="form-title">Farmer Registration</p>
-                <form>
+                <!-- Added id="farmer-form" -->
+                <form id="farmer-form">
                     <label>Full Name</label><br />
-                    <input type="text" name="f_name" style="width:100%;"><br /><br />
+                    <input type="text" name="f_name" style="width:100%;" required><br /><br />
 
                     <label>Address</label><br />
-                    <input type="text" name="address" style="width:100%;"><br /><br />
+                    <input type="text" name="address" style="width:100%;" required><br /><br />
 
                     <table width="100%">
                         <tr>
@@ -43,8 +44,8 @@
                             <td><label>Phone Number</label></td>
                         </tr>
                         <tr>
-                            <td><input type="email" name="email" style="width: 95%;"></td>
-                            <td><input type="text" name="tnum" style="width: 95%;"></td>
+                            <td><input type="email" name="email" style="width: 95%;" required></td>
+                            <td><input type="text" name="tnum" style="width: 95%;" required></td>
                         </tr>
                     </table><br />
 
@@ -54,8 +55,8 @@
                             <td><label>Confirm Password</label></td>
                         </tr>
                         <tr>
-                            <td><input type="password" name="password" style="width: 95%;" required></td>
-                            <td><input type="password" name="confirm_password" style="width: 95%;" required></td>
+                            <td><input type="password" name="password" id="farmer-password" style="width: 95%;" required></td>
+                            <td><input type="password" name="confirm_password" id="farmer-confirm" style="width: 95%;" required></td>
                         </tr>
                     </table><br />
 
@@ -105,12 +106,13 @@
         <section id="market" class="market">
             <div class="form-card">
                 <p class="form-title">Market Registration</p>
-                <form>
+                <!-- Added id="market-form" -->
+                <form id="market-form">
                     <label>Market Name</label><br />
-                    <input type="text" name="m_name" style="width:100%;"><br /><br />
+                    <input type="text" name="m_name" style="width:100%;" required><br /><br />
 
                     <label>Address</label><br />
-                    <input type="text" name="m_address" style="width:100%;"><br /><br />
+                    <input type="text" name="m_address" style="width:100%;" required><br /><br />
 
                     <table width="100%">
                         <tr>
@@ -118,8 +120,8 @@
                             <td><label>Phone Number</label></td>
                         </tr>
                         <tr>
-                            <td><input type="email" name="m_email" style="width: 95%;"></td>
-                            <td><input type="text" name="m_phone" style="width: 95%;"></td>
+                            <td><input type="email" name="m_email" style="width: 95%;" required></td>
+                            <td><input type="text" name="m_phone" style="width: 95%;" required></td>
                         </tr>
                     </table><br />
 
@@ -129,8 +131,8 @@
                             <td><label>Confirm Password</label></td>
                         </tr>
                         <tr>
-                            <td><input type="password" name="m_password" style="width: 95%;" required></td>
-                            <td><input type="password" name="m_confirm_password" style="width: 95%;" required></td>
+                            <td><input type="password" name="m_password" id="market-password" style="width: 95%;" required></td>
+                            <td><input type="password" name="m_confirm_password" id="market-confirm" style="width: 95%;" required></td>
                         </tr>
                     </table><br />
 
@@ -209,6 +211,68 @@
     document.getElementById('tnc-link-market').addEventListener('click', function(event) {
         event.preventDefault();
         alert(tncMessage);
+    });
+
+    // --- FARMER FORM SUBMISSION & LOCALSTORAGE ---
+    const farmerForm = document.getElementById("farmer-form");
+    farmerForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const password = document.getElementById("farmer-password").value;
+        const confirmPassword = document.getElementById("farmer-confirm").value;
+
+        if (password !== confirmPassword) {
+            alert("Passwords do not match. Please re-enter.");
+            return;
+        }
+
+        const formData = new FormData(farmerForm);
+        const newFarmer = {
+            fullName: formData.get("f_name"),
+            address: formData.get("address"),
+            email: formData.get("email"),
+            phone: formData.get("tnum"),
+            password: password,
+            crops: formData.getAll("crops[]")
+        };
+
+        const existingFarmers = JSON.parse(localStorage.getItem("farmers")) || [];
+        existingFarmers.push(newFarmer);
+        localStorage.setItem("farmers", JSON.stringify(existingFarmers));
+
+        alert("Farmer Registration Successful!");
+        farmerForm.reset();
+    });
+
+    // --- MARKET FORM SUBMISSION & LOCALSTORAGE ---
+    const marketForm = document.getElementById("market-form");
+    marketForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const password = document.getElementById("market-password").value;
+        const confirmPassword = document.getElementById("market-confirm").value;
+
+        if (password !== confirmPassword) {
+            alert("Passwords do not match. Please re-enter.");
+            return;
+        }
+
+        const formData = new FormData(marketForm);
+        const newMarket = {
+            marketName: formData.get("m_name"),
+            address: formData.get("m_address"),
+            email: formData.get("m_email"),
+            phone: formData.get("m_phone"),
+            password: password,
+            crops: formData.getAll("m_crops[]")
+        };
+
+        const existingMarkets = JSON.parse(localStorage.getItem("markets")) || [];
+        existingMarkets.push(newMarket);
+        localStorage.setItem("markets", JSON.stringify(existingMarkets));
+
+        alert("Market Registration Successful!");
+        marketForm.reset();
     });
 </script>
 
