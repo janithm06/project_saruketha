@@ -1,187 +1,215 @@
-<DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
-<title>AgroMart.lk - User Registration</title>
-<link rel="stylesheet" href="CSS/main.css">
-<link rel="stylesheet" href="CSS/login.css">
+    <title>AgroMart.lk - User Registration</title>
+    <link rel="stylesheet" href="CSS/main.css">
+    <link rel="stylesheet" href="CSS/login.css">
 </head>
 <body>
 <header class="navbar">
     <div>
         <img src="Assests/logo.png" alt="Logo" class="logo">
     </div>
-        <ul class="nav-links">
-            <li><a href="#home" class="active">Home</a></li>
-            <li><a href="#alerts">Alerts</a></li>
-            <li><a href="#markets">Markets</a></li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="farmer_login.html" class="login">Login</a></li>
-            <li><a href="farmer_register.html" class="register">Register</a></li>
-        </ul>
+    <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#alerts">Alerts</a></li>
+        <li><a href="#markets">Markets</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="farmer_login.html" class="login">Login</a></li>
+        <li><a href="farmer_register.html" class="register">Register</a></li>
+    </ul>
 </header>
 
-<div class="button">
-    <button onclick="showform(market)">Market Registration</button>
-    <button onclick="showform(farmer)">Farmer Registration</button>
+<div class="register_container">
+    <div class="register-content-wrapper">
+        <div class="switch_button">
+            <button type="button" id="btn-market" onclick="showform('market')">Market Registration</button>
+            <button type="button" id="btn-farmer" onclick="showform('farmer')" class="active">Farmer Registration</button>
+        </div>
+
+        <section id="farmer" class="farmer">
+            <div class="form-card">
+                <p class="form-title">Farmer Registration</p>
+                <form>
+                    <label>Full Name</label><br />
+                    <input type="text" name="f_name" style="width:100%;"><br /><br />
+
+                    <label>Address</label><br />
+                    <input type="text" name="address" style="width:100%;"><br /><br />
+
+                    <table width="100%">
+                        <tr>
+                            <td><label>Email</label></td>
+                            <td><label>Phone Number</label></td>
+                        </tr>
+                        <tr>
+                            <td><input type="email" name="email" style="width: 95%;"></td>
+                            <td><input type="text" name="tnum" style="width: 95%;"></td>
+                        </tr>
+                    </table><br />
+
+                    <table width="100%">
+                        <tr>
+                            <td><label>Password</label></td>
+                            <td><label>Confirm Password</label></td>
+                        </tr>
+                        <tr>
+                            <td><input type="password" name="password" style="width: 95%;" required></td>
+                            <td><input type="password" name="confirm_password" style="width: 95%;" required></td>
+                        </tr>
+                    </table><br />
+
+                    <div class="crop-selection">
+                        <label>What crops do you grow?</label>
+                        
+                        <div class="crop-pills">
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Carrot"><span>Carrot</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Potato"><span>Potato</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Red Onion"><span>Red Onion</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Tomato"><span>Tomato</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Green Chili"><span>Green Chili</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Cabbage"><span>Cabbage</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Beans"><span>Beans</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Paddy"><span>Paddy (Rice)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <table>
+                        <tr>
+                            <td><input type="checkbox" value="terms" class="terms-checkbox" required></td>
+                            <td><label class="tnc-label">I have read and agree to the AgroMart.lk <a href="#" class="tnc" id="tnc-link-farmer"> Terms and Conditions</a></label></td>
+                        </tr>
+                    </table><br />
+
+                    <input type="submit" value="Register" class="register-btn">
+                </form>
+            </div>
+        </section>
+
+        <section id="market" class="market">
+            <div class="form-card">
+                <p class="form-title">Market Registration</p>
+                <form>
+                    <label>Market Name</label><br />
+                    <input type="text" name="m_name" style="width:100%;"><br /><br />
+
+                    <label>Address</label><br />
+                    <input type="text" name="m_address" style="width:100%;"><br /><br />
+
+                    <table width="100%">
+                        <tr>
+                            <td><label>Email</label></td>
+                            <td><label>Phone Number</label></td>
+                        </tr>
+                        <tr>
+                            <td><input type="email" name="m_email" style="width: 95%;"></td>
+                            <td><input type="text" name="m_phone" style="width: 95%;"></td>
+                        </tr>
+                    </table><br />
+
+                    <table width="100%">
+                        <tr>
+                            <td><label>Password</label></td>
+                            <td><label>Confirm Password</label></td>
+                        </tr>
+                        <tr>
+                            <td><input type="password" name="m_password" style="width: 95%;" required></td>
+                            <td><input type="password" name="m_confirm_password" style="width: 95%;" required></td>
+                        </tr>
+                    </table><br />
+
+                    <div class="crop-selection">
+                        <label>What crops do you buy/sell?</label>
+                        
+                        <div class="crop-pills">
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Carrot"><span>Carrot</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Potato"><span>Potato</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Red Onion"><span>Red Onion</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Tomato"><span>Tomato</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Green Chili"><span>Green Chili</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Cabbage"><span>Cabbage</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Beans"><span>Beans</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Paddy"><span>Paddy (Rice)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <table>
+                        <tr>
+                            <td><input type="checkbox" value="terms" class="terms-checkbox" required></td>
+                            <td><label class="tnc-label">I have read and agree to the AgroMart.lk <a href="#" class="tnc" id="tnc-link-market"> Terms and Conditions</a></label></td>
+                        </tr>
+                    </table><br />
+
+                    <input type="submit" value="Register" class="register-btn">
+                </form>
+            </div>
+        </section>
+    </div>
 </div>
 
-<section id="farmer">
-    <div class="farmer">
-        <p>Farmer Registration</p>
-        <form>
-            <label>Full Name</label>
-            <input type="text" name="f_name"><br /><br />
-
-            <label>Email</label>
-            <input type="email" name="email"><br /><br />
-
-            <label>Password</label>
-            <input type="password" name="password"><br /><br />
-
-            <label>Confirm Password</label>
-            <input type="password" name="confirm_password"><br /><br />
-
-            <label>Phone Number</label>
-            <input type="text" name="tnum"><br /><br />
-
-            <label>District</label>
-            <select type="dropdown">
-                <option value="" disabled selected>Select your district</option>
-                <option value="Ampara">Ampara</option>
-                <option value="Anuradhapura">Anuradhapura</option>
-                <option value="Badulla">Badulla</option>
-                <option value="Batticaloa">Batticaloa</option>
-                <option value="Colombo">Colombo</option>
-                <option value="Galle">Galle</option>
-                <option value="Gampaha">Gampaha</option>
-                <option value="Hambantota">Hambantota</option>
-                <option value="Jaffna">Jaffna</option>
-                <option value="Kalutara">Kalutara</option>
-                <option value="Kandy">Kandy</option>
-                <option value="Kegalle">Kegalle</option>
-                <option value="Kilinochchi">Kilinochchi</option>
-                <option value="Kurunegala">Kurunegala</option>
-                <option value="Mannar">Mannar</option>
-                <option value="Matale">Matale</option>
-                <option value="Matara">Matara</option>
-                <option value="Monaragala">Monaragala</option>
-                <option value="Mullaitivu">Mullaitivu</option>
-                <option value="Nuwara Eliya">Nuwara Eliya</option>
-                <option value="Polonnaruwa">Polonnaruwa</option>
-                <option value="Puttalam">Puttalam</option>
-                <option value="Ratnapura">Ratnapura</option>
-                <option value="Trincomalee">Trincomalee</option>
-                <option value="Vavuniya">Vavuniya</option>
-            </select><br /><br />
-
-            <label>Address</label>
-            <input type="text" name="address"><br /><br />
-
-            <label>Crop Type</label><br />
-            <input type="checkbox" name="carrot">
-            <label>Carrot</label>
-
-            <input type="checkbox" name="potato">
-            <label>Potato</label><br />
-
-            <input type="checkbox" name="onion">
-            <label>Onion</label>
-
-            <input type="checkbox" name="tomato">
-            <label>Tomato</label><br /><br />
-
-            <input type="submit" value="Register">
-            <input type="reset" value="Reset">
-        </form>
-    </div>
-</section>
-
-<section id="market">
-    <div class="market">
-        <p>Market Registration</p>
-        <form>
-            <label>Market Name</label>
-            <input type="text" name="m_name"><br /><br />
-
-            <label>Email</label>
-            <input type="email" name="m_email"><br /><br />
-
-            <label>Password</label>
-            <input type="password" name="m_password"><br /><br />
-
-            <label>Confirm Password</label>
-            <input type="password" name="m_confirm_password"><br /><br />
-
-            <label>Phone Number</label>
-            <input type="text" name="m_phone"><br /><br />
-
-            <label>District</label>
-            <select type="dropdown">
-                <option value="" disabled selected>Select your district</option>
-                <option value="Ampara">Ampara</option>
-                <option value="Anuradhapura">Anuradhapura</option>
-                <option value="Badulla">Badulla</option>
-                <option value="Batticaloa">Batticaloa</option>
-                <option value="Colombo">Colombo</option>
-                <option value="Galle">Galle</option>
-                <option value="Gampaha">Gampaha</option>
-                <option value="Hambantota">Hambantota</option>
-                <option value="Jaffna">Jaffna</option>
-                <option value="Kalutara">Kalutara</option>
-                <option value="Kandy">Kandy</option>
-                <option value="Kegalle">Kegalle</option>
-                <option value="Kilinochchi">Kilinochchi</option>
-                <option value="Kurunegala">Kurunegala</option>
-                <option value="Mannar">Mannar</option>
-                <option value="Matale">Matale</option>
-                <option value="Matara">Matara</option>
-                <option value="Monaragala">Monaragala</option>
-                <option value="Mullaitivu">Mullaitivu</option>
-                <option value="Nuwara Eliya">Nuwara Eliya</option>
-                <option value="Polonnaruwa">Polonnaruwa</option>
-                <option value="Puttalam">Puttalam</option>
-                <option value="Ratnapura">Ratnapura</option>
-                <option value="Trincomalee">Trincomalee</option>
-                <option value="Vavuniya">Vavuniya</option>
-            </select><br /><br />
-
-            <label>Address</label>
-            <input type="text" name="m_address"><br /><br />
-
-            <label>Selling Crop</label><br />
-            <input type="checkbox" name="carrot">
-            <label>Carrot</label>
-
-            <input type="checkbox" name="potato">
-            <label>Potato</label><br />
-
-            <input type="checkbox" name="onion">
-            <label>Onion</label>
-
-            <input type="checkbox" name="tomato">
-            <label>Tomato</label><br /><br />
-
-            <input type="submit" value="Register">
-            <input type="reset" value="Reset">
-        </form>
-    </div>
-</section>
-
 <script>
-    function showform(x){
-
+    function showform(formType) {
         var market = document.getElementById("market");
         var farmer = document.getElementById("farmer");
+        var btnMarket = document.getElementById("btn-market");
+        var btnFarmer = document.getElementById("btn-farmer");
         
-        if(x == market){
-            document.getElementById("market").style.display = "block";
-            document.getElementById("farmer").style.display = "none";
-        }
-        else if(x == farmer){
-            document.getElementById("farmer").style.display = "block";
-            document.getElementById("market").style.display = "none";
+        if (formType === 'market') {
+            market.style.display = "block";
+            farmer.style.display = "none";
+            btnMarket.classList.add("active");
+            btnFarmer.classList.remove("active");
+        } else if (formType === 'farmer') {
+            farmer.style.display = "block";
+            market.style.display = "none";
+            btnFarmer.classList.add("active");
+            btnMarket.classList.remove("active");
         }
     }
+
+    const tncMessage = `Terms and Conditions:\n\n1. You must be at least 18 years old to register.\n2. You agree to provide accurate information.\n3. You consent to receive communications from AgroMart.lk.\n4. You agree to comply with all applicable laws and regulations.\n5. AgroMart.lk reserves the right to terminate accounts that violate these terms.`;
+
+    document.getElementById('tnc-link-farmer').addEventListener('click', function(event) {
+        event.preventDefault();
+        alert(tncMessage);
+    });
+
+    document.getElementById('tnc-link-market').addEventListener('click', function(event) {
+        event.preventDefault();
+        alert(tncMessage);
+    });
 </script>
 
 </body>
