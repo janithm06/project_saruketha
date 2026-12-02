@@ -11,7 +11,7 @@
         <img src="Assests/logo.png" alt="Logo" class="logo">
     </div>
     <ul class="nav-links">
-        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="index.html" class="active">Home</a></li>
         <li><a href="#alerts">Alerts</a></li>
         <li><a href="#markets">Markets</a></li>
         <li><a href="#about">About Us</a></li>
@@ -30,7 +30,12 @@
         <section id="farmer" class="farmer">
             <div class="form-card">
                 <p class="form-title">Farmer Registration</p>
-                <!-- Added id="farmer-form" -->
+                
+                <!-- Success Message Banner -->
+                <div id="farmer-success" class="success-message">
+                    Registration successful! <a href="farmer_login.html">Back to Login</a>
+                </div>
+
                 <form id="farmer-form">
                     <label>Full Name</label><br />
                     <input type="text" name="f_name" style="width:100%;" required><br /><br />
@@ -62,32 +67,15 @@
 
                     <div class="crop-selection">
                         <label>What crops do you grow?</label>
-                        
                         <div class="crop-pills">
-                            <label class="pill">
-                                <input type="checkbox" name="crops[]" value="Carrot"><span>Carrot</span>
-                            </label>
-                            <label class="pill">
-                                <input type="checkbox" name="crops[]" value="Potato"><span>Potato</span>
-                            </label>
-                            <label class="pill">
-                                <input type="checkbox" name="crops[]" value="Red Onion"><span>Red Onion</span>
-                            </label>
-                            <label class="pill">
-                                <input type="checkbox" name="crops[]" value="Tomato"><span>Tomato</span>
-                            </label>
-                            <label class="pill">
-                                <input type="checkbox" name="crops[]" value="Green Chili"><span>Green Chili</span>
-                            </label>
-                            <label class="pill">
-                                <input type="checkbox" name="crops[]" value="Cabbage"><span>Cabbage</span>
-                            </label>
-                            <label class="pill">
-                                <input type="checkbox" name="crops[]" value="Beans"><span>Beans</span>
-                            </label>
-                            <label class="pill">
-                                <input type="checkbox" name="crops[]" value="Paddy"><span>Paddy (Rice)</span>
-                            </label>
+                            <label class="pill"><input type="checkbox" name="crops[]" value="Carrot"><span>Carrot</span></label>
+                            <label class="pill"><input type="checkbox" name="crops[]" value="Potato"><span>Potato</span></label>
+                            <label class="pill"><input type="checkbox" name="crops[]" value="Red Onion"><span>Red Onion</span></label>
+                            <label class="pill"><input type="checkbox" name="crops[]" value="Tomato"><span>Tomato</span></label>
+                            <label class="pill"><input type="checkbox" name="crops[]" value="Green Chili"><span>Green Chili</span></label>
+                            <label class="pill"><input type="checkbox" name="crops[]" value="Cabbage"><span>Cabbage</span></label>
+                            <label class="pill"><input type="checkbox" name="crops[]" value="Beans"><span>Beans</span></label>
+                            <label class="pill"><input type="checkbox" name="crops[]" value="Paddy"><span>Paddy (Rice)</span></label>
                         </div>
                     </div>
 
@@ -106,7 +94,12 @@
         <section id="market" class="market">
             <div class="form-card">
                 <p class="form-title">Market Registration</p>
-                <!-- Added id="market-form" -->
+                
+                <!-- Success Message Banner -->
+                <div id="market-success" class="success-message">
+                    Registration successful! <a href="farmer_login.html">Back to Login</a>
+                </div>
+
                 <form id="market-form">
                     <label>Market Name</label><br />
                     <input type="text" name="m_name" style="width:100%;" required><br /><br />
@@ -138,32 +131,15 @@
 
                     <div class="crop-selection">
                         <label>What crops do you buy/sell?</label>
-                        
                         <div class="crop-pills">
-                            <label class="pill">
-                                <input type="checkbox" name="m_crops[]" value="Carrot"><span>Carrot</span>
-                            </label>
-                            <label class="pill">
-                                <input type="checkbox" name="m_crops[]" value="Potato"><span>Potato</span>
-                            </label>
-                            <label class="pill">
-                                <input type="checkbox" name="m_crops[]" value="Red Onion"><span>Red Onion</span>
-                            </label>
-                            <label class="pill">
-                                <input type="checkbox" name="m_crops[]" value="Tomato"><span>Tomato</span>
-                            </label>
-                            <label class="pill">
-                                <input type="checkbox" name="m_crops[]" value="Green Chili"><span>Green Chili</span>
-                            </label>
-                            <label class="pill">
-                                <input type="checkbox" name="m_crops[]" value="Cabbage"><span>Cabbage</span>
-                            </label>
-                            <label class="pill">
-                                <input type="checkbox" name="m_crops[]" value="Beans"><span>Beans</span>
-                            </label>
-                            <label class="pill">
-                                <input type="checkbox" name="m_crops[]" value="Paddy"><span>Paddy (Rice)</span>
-                            </label>
+                            <label class="pill"><input type="checkbox" name="m_crops[]" value="Carrot"><span>Carrot</span></label>
+                            <label class="pill"><input type="checkbox" name="m_crops[]" value="Potato"><span>Potato</span></label>
+                            <label class="pill"><input type="checkbox" name="m_crops[]" value="Red Onion"><span>Red Onion</span></label>
+                            <label class="pill"><input type="checkbox" name="m_crops[]" value="Tomato"><span>Tomato</span></label>
+                            <label class="pill"><input type="checkbox" name="m_crops[]" value="Green Chili"><span>Green Chili</span></label>
+                            <label class="pill"><input type="checkbox" name="m_crops[]" value="Cabbage"><span>Cabbage</span></label>
+                            <label class="pill"><input type="checkbox" name="m_crops[]" value="Beans"><span>Beans</span></label>
+                            <label class="pill"><input type="checkbox" name="m_crops[]" value="Paddy"><span>Paddy (Rice)</span></label>
                         </div>
                     </div>
 
@@ -213,7 +189,7 @@
         alert(tncMessage);
     });
 
-    // --- FARMER FORM SUBMISSION & LOCALSTORAGE ---
+    //FARMER FORM SUBMISSION
     const farmerForm = document.getElementById("farmer-form");
     farmerForm.addEventListener("submit", function(event) {
         event.preventDefault();
@@ -226,25 +202,11 @@
             return;
         }
 
-        const formData = new FormData(farmerForm);
-        const newFarmer = {
-            fullName: formData.get("f_name"),
-            address: formData.get("address"),
-            email: formData.get("email"),
-            phone: formData.get("tnum"),
-            password: password,
-            crops: formData.getAll("crops[]")
-        };
-
-        const existingFarmers = JSON.parse(localStorage.getItem("farmers")) || [];
-        existingFarmers.push(newFarmer);
-        localStorage.setItem("farmers", JSON.stringify(existingFarmers));
-
-        alert("Farmer Registration Successful!");
-        farmerForm.reset();
+        farmerForm.style.display = "none";
+        document.getElementById("farmer-success").style.display = "block";
     });
 
-    // --- MARKET FORM SUBMISSION & LOCALSTORAGE ---
+    // market form submission
     const marketForm = document.getElementById("market-form");
     marketForm.addEventListener("submit", function(event) {
         event.preventDefault();
@@ -257,22 +219,8 @@
             return;
         }
 
-        const formData = new FormData(marketForm);
-        const newMarket = {
-            marketName: formData.get("m_name"),
-            address: formData.get("m_address"),
-            email: formData.get("m_email"),
-            phone: formData.get("m_phone"),
-            password: password,
-            crops: formData.getAll("m_crops[]")
-        };
-
-        const existingMarkets = JSON.parse(localStorage.getItem("markets")) || [];
-        existingMarkets.push(newMarket);
-        localStorage.setItem("markets", JSON.stringify(existingMarkets));
-
-        alert("Market Registration Successful!");
-        marketForm.reset();
+        marketForm.style.display = "none";
+        document.getElementById("market-success").style.display = "block";
     });
 </script>
 
