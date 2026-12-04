@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AgroMart.lk - User Registration</title>
+    <link rel="stylesheet" href="CSS/main.css">
+    <link rel="stylesheet" href="CSS/login.css">
+</head>
+<body>
+<header class="navbar">
+    <div>
+        <img src="Assests/logo.png" alt="Logo" class="logo">
+    </div>
+    <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#alerts">Alerts</a></li>
+        <li><a href="#markets">Markets</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="farmer_login.html" class="login">Login</a></li>
+        <li><a href="farmer_register.html" class="register">Register</a></li>
+    </ul>
+</header>
+
+<div class="register_container">
+    <div class="register-content-wrapper">
+        <div class="switch_button">
+            <button type="button" id="btn-market" onclick="showform('market')">Market Registration</button>
+            <button type="button" id="btn-farmer" onclick="showform('farmer')" class="active">Farmer Registration</button>
+        </div>
+
+        <section id="farmer" class="farmer">
+            <div class="form-card">
+                <p class="form-title">Farmer Registration</p>
+                <!-- Added id="farmer-form" -->
+                <form id="farmer-form">
+                    <label>Full Name</label><br />
+                    <input type="text" name="f_name" style="width:100%;" required><br /><br />
+
+                    <label>Address</label><br />
+                    <input type="text" name="address" style="width:100%;" required><br /><br />
+
+                    <table width="100%">
+                        <tr>
+                            <td><label>Email</label></td>
+                            <td><label>Phone Number</label></td>
+                        </tr>
+                        <tr>
+                            <td><input type="email" name="email" style="width: 95%;" required></td>
+                            <td><input type="text" name="tnum" style="width: 95%;" required></td>
+                        </tr>
+                    </table><br />
+
+                    <table width="100%">
+                        <tr>
+                            <td><label>Password</label></td>
+                            <td><label>Confirm Password</label></td>
+                        </tr>
+                        <tr>
+                            <td><input type="password" name="password" id="farmer-password" style="width: 95%;" required></td>
+                            <td><input type="password" name="confirm_password" id="farmer-confirm" style="width: 95%;" required></td>
+                        </tr>
+                    </table><br />
+
+                    <div class="crop-selection">
+                        <label>What crops do you grow?</label>
+                        
+                        <div class="crop-pills">
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Carrot"><span>Carrot</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Potato"><span>Potato</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Red Onion"><span>Red Onion</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Tomato"><span>Tomato</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Green Chili"><span>Green Chili</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Cabbage"><span>Cabbage</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Beans"><span>Beans</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="crops[]" value="Paddy"><span>Paddy (Rice)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <table>
+                        <tr>
+                            <td><input type="checkbox" value="terms" class="terms-checkbox" required></td>
+                            <td><label class="tnc-label">I have read and agree to the AgroMart.lk <a href="#" class="tnc" id="tnc-link-farmer"> Terms and Conditions</a></label></td>
+                        </tr>
+                    </table><br />
+
+                    <input type="submit" value="Register" class="register-btn">
+                </form>
+            </div>
+        </section>
+
+        <section id="market" class="market">
+            <div class="form-card">
+                <p class="form-title">Market Registration</p>
+                <!-- Added id="market-form" -->
+                <form id="market-form">
+                    <label>Market Name</label><br />
+                    <input type="text" name="m_name" style="width:100%;" required><br /><br />
+
+                    <label>Address</label><br />
+                    <input type="text" name="m_address" style="width:100%;" required><br /><br />
+
+                    <table width="100%">
+                        <tr>
+                            <td><label>Email</label></td>
+                            <td><label>Phone Number</label></td>
+                        </tr>
+                        <tr>
+                            <td><input type="email" name="m_email" style="width: 95%;" required></td>
+                            <td><input type="text" name="m_phone" style="width: 95%;" required></td>
+                        </tr>
+                    </table><br />
+
+                    <table width="100%">
+                        <tr>
+                            <td><label>Password</label></td>
+                            <td><label>Confirm Password</label></td>
+                        </tr>
+                        <tr>
+                            <td><input type="password" name="m_password" id="market-password" style="width: 95%;" required></td>
+                            <td><input type="password" name="m_confirm_password" id="market-confirm" style="width: 95%;" required></td>
+                        </tr>
+                    </table><br />
+
+                    <div class="crop-selection">
+                        <label>What crops do you buy/sell?</label>
+                        
+                        <div class="crop-pills">
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Carrot"><span>Carrot</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Potato"><span>Potato</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Red Onion"><span>Red Onion</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Tomato"><span>Tomato</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Green Chili"><span>Green Chili</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Cabbage"><span>Cabbage</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Beans"><span>Beans</span>
+                            </label>
+                            <label class="pill">
+                                <input type="checkbox" name="m_crops[]" value="Paddy"><span>Paddy (Rice)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <table>
+                        <tr>
+                            <td><input type="checkbox" value="terms" class="terms-checkbox" required></td>
+                            <td><label class="tnc-label">I have read and agree to the AgroMart.lk <a href="#" class="tnc" id="tnc-link-market"> Terms and Conditions</a></label></td>
+                        </tr>
+                    </table><br />
+
+                    <input type="submit" value="Register" class="register-btn">
+                </form>
+            </div>
+        </section>
+    </div>
+</div>
+
+<script>
+    function showform(formType) {
+        var market = document.getElementById("market");
+        var farmer = document.getElementById("farmer");
+        var btnMarket = document.getElementById("btn-market");
+        var btnFarmer = document.getElementById("btn-farmer");
+        
+        if (formType === 'market') {
+            market.style.display = "block";
+            farmer.style.display = "none";
+            btnMarket.classList.add("active");
+            btnFarmer.classList.remove("active");
+        } else if (formType === 'farmer') {
+            farmer.style.display = "block";
+            market.style.display = "none";
+            btnFarmer.classList.add("active");
+            btnMarket.classList.remove("active");
+        }
+    }
+
+    const tncMessage = `Terms and Conditions:\n\n1. You must be at least 18 years old to register.\n2. You agree to provide accurate information.\n3. You consent to receive communications from AgroMart.lk.\n4. You agree to comply with all applicable laws and regulations.\n5. AgroMart.lk reserves the right to terminate accounts that violate these terms.`;
+
+    document.getElementById('tnc-link-farmer').addEventListener('click', function(event) {
+        event.preventDefault();
+        alert(tncMessage);
+    });
+
+    document.getElementById('tnc-link-market').addEventListener('click', function(event) {
+        event.preventDefault();
+        alert(tncMessage);
+    });
+
+    // --- FARMER FORM SUBMISSION & LOCALSTORAGE ---
+    const farmerForm = document.getElementById("farmer-form");
+    farmerForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const password = document.getElementById("farmer-password").value;
+        const confirmPassword = document.getElementById("farmer-confirm").value;
+
+        if (password !== confirmPassword) {
+            alert("Passwords do not match. Please re-enter.");
+            return;
+        }
+
+        const formData = new FormData(farmerForm);
+        const newFarmer = {
+            fullName: formData.get("f_name"),
+            address: formData.get("address"),
+            email: formData.get("email"),
+            phone: formData.get("tnum"),
+            password: password,
+            crops: formData.getAll("crops[]")
+        };
+
+        const existingFarmers = JSON.parse(localStorage.getItem("farmers")) || [];
+        existingFarmers.push(newFarmer);
+        localStorage.setItem("farmers", JSON.stringify(existingFarmers));
+
+        alert("Farmer Registration Successful!");
+        farmerForm.reset();
+    });
+
+    // --- MARKET FORM SUBMISSION & LOCALSTORAGE ---
+    const marketForm = document.getElementById("market-form");
+    marketForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const password = document.getElementById("market-password").value;
+        const confirmPassword = document.getElementById("market-confirm").value;
+
+        if (password !== confirmPassword) {
+            alert("Passwords do not match. Please re-enter.");
+            return;
+        }
+
+        const formData = new FormData(marketForm);
+        const newMarket = {
+            marketName: formData.get("m_name"),
+            address: formData.get("m_address"),
+            email: formData.get("m_email"),
+            phone: formData.get("m_phone"),
+            password: password,
+            crops: formData.getAll("m_crops[]")
+        };
+
+        const existingMarkets = JSON.parse(localStorage.getItem("markets")) || [];
+        existingMarkets.push(newMarket);
+        localStorage.setItem("markets", JSON.stringify(existingMarkets));
+
+        alert("Market Registration Successful!");
+        marketForm.reset();
+    });
+</script>
+
+</body>
+</html>

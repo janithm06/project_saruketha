@@ -1,17 +1,4 @@
-/*login section */
-
-.login-section {  
-    margin:100px;
-    margin-left: auto;
-    margin-right: auto;
-    background-position: center;
-    backdrop-filter: blur(10px);
-    background: #ffffff6f;
-    padding: 10px;
-    border-radius: 30px;
-    width: 400px;
-    height: 500px;
-
+.login-box01 {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -41,3 +28,146 @@
         border-radius: 5px;
 }
 
+.login-box02 {
+    background-color: #308f4b40;
+    padding: 30px 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(5px);
+    border: 2px solid #80dc7da5;
+}
+
+.register_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 90px);
+    padding: 20px;
+    
+    
+}
+
+.register-content-wrapper {
+    width: 100%;
+    max-width: 500px;
+    background-color: #e5e5e5d8;
+    backdrop-filter: blur(5px);
+    padding: 30px 40px;
+    border-radius: 15px;
+    border: 2px solid #80dc7da5;
+}
+
+.switch_button {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.switch_button button {
+    background-color: #f0f0f0;
+    color: #308f4b;
+    border: 1px solid #308f4b;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.switch_button button:hover {
+    background-color: #308f4b;
+    color: #fff;
+}
+
+.switch_button button.active {
+    background-color: #308f4b;
+    color: #fff;
+}
+
+.farmer {
+    display: block;
+}
+
+.form-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.market {
+    display: none;
+}
+
+.crop-selection {
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.crop-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+/* Hide the default square checkbox */
+.crop-pills input[type="checkbox"] {
+    display: none;
+}
+
+.crop-pills .pill span {
+    display: inline-block;
+    padding: 6px 14px;
+    background-color: #ffffff;
+    color: #000000;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.crop-pills .pill span:hover {
+    background-color: #e8f5ec;
+}
+
+.crop-pills input[type="checkbox"]:checked + span {
+    background-color: #308f4b;
+    color: #ffffff;
+}
+
+.tnc {
+    color: #308f4b;
+    text-decoration: none;
+}
+
+.terms-checkbox {
+    margin-right: 10px;
+    width: 16px;
+    height: 16px;
+}
+
+.tnc-label {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #000000;
+}
+
+.register-btn {
+    background-color: #308f4b;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    justify-content: center;
+    width: 100%;
+}
