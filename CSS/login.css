@@ -1,23 +1,26 @@
-* {
-    box-sizing: border-box;
-}
+*{margin: 0;}
 
 body {
     background-image: url('../Assests/Background.jpg');
     background-size: cover;
     margin: 0;
-    padding-top: 90px;
+    
 }
 
+/* header*/
+* {
+    box-sizing: border-box;
+}
+
+
 .navbar {
-    font-family: ;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px 40px;
-    background-color: #ffffff6f;
+    background-color: #ffffff;
     box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-    position: fixed;
+    position: sticky;
     top: 0;
     left: 0;
     width: 100%;
@@ -26,11 +29,16 @@ body {
     z-index: 1000;
 }
 
-.logo{
-    max-width: 200px;
-    display: block;
-    height: auto;
+
+.brand{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+font-size: 25px;
+font-weight: bold;
+color: #2e8b3d;
+text-decoration: none;
+
 }
+
 
 .nav-links {
     display: flex;
@@ -49,6 +57,7 @@ body {
     border-radius: 10px;
     padding: 8px;
     transition: color 0.3s ease, border 0.3s ease;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
 .nav-links a:hover {
@@ -58,21 +67,15 @@ body {
     padding: 8px;
 }
 
-.nav-links a.login {
+.nav-links a.login,.nav-links a.register {
     background-color: #308F4B;
     color: #ffffff;
     padding: 8px 16px;
 }
 
-.nav-links a.login:hover {
+.nav-links a.login:hover,.nav-links a.register:hover {
     border: 2px solid #ffffff;
     border-radius: 10px;
-    padding: 8px 16px;
-}
-
-.nav-links a.register {
-    background-color: #ffffff;
-    color: #308F4B;
     padding: 8px 16px;
 }
 
@@ -84,8 +87,8 @@ body {
     
     background-position: center;
     backdrop-filter: blur(10px);
-     background-color: #e5e5e5d8;
-     border: 2px solid #80dc7da5;
+    background-color: #e5e5e5d8;
+    border: 2px solid #80dc7da5;
     padding: 10px;
     border-radius: 30px;
     width: 400px;
