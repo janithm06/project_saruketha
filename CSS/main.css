@@ -10,6 +10,7 @@ body {
 }
 
 .navbar {
+    font-family: ;
     display: flex;
     justify-content: space-between;
     align-items: center;

@@ -1,4 +1,4 @@
-<DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
 <title>Login</title>
@@ -11,10 +11,10 @@
         <img src="Assests/logo.png" alt="Logo" class="logo">
     </div>
         <ul class="nav-links">
-            <li><a href="index.html#home" class="active">Home</a></li>
-            <li><a href="index.html#alerts">Alerts</a></li>
-            <li><a href="index.html#markets">Markets</a></li>
-            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#alerts">Alerts</a></li>
+            <li><a href="#markets">Markets</a></li>
+            <li><a href="#about">About Us</a></li>
             <li><a href="farmer_login.html" class="login">Login</a></li>
             <li><a href="farmer_register.html" class="register">Register</a></li>
         </ul>
@@ -25,15 +25,15 @@
 <section class="login-section">
     <div class="login-box" >
         
-        <h1>Welcome Back</h1>
+        <h2>Welcome Back</h2>
 
-        <form action="" method="post">
+        <form action="" method="post" id="loginForm">
 
-            <label>User Name: </label><br>
-            <input type="text" name="username" class="details"><br><br>
+            <label>Email Address: </label><br>
+            <input type="email" id="email" name="email" class="details" required><br><br>
 
             <label>Password:</label><br>
-            <input type="password" name="password" class="details"><br><br>
+            <input type="password" id="password" name="password" class="details"><br><br>
 
             <a href="forgot_password.html">Forgot Password</a>
             <br><br>
@@ -42,10 +42,13 @@
 
            <button type="button" id="register" onclick="window.location.href='farmer_register.html'">Register</button> 
 
+
         </form>
 
-    </div>   
+        <script src="JS/login.js"></script>
+    </div>  
 
+</section>
 
 </body>
 </html>

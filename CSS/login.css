@@ -2,12 +2,12 @@
 /* login and forgot password pages styles */ 
 
 .login-section {  
-    margin:100px;
-    margin-left: auto;
-    margin-right: auto;
+    margin:100px auto;
+    
     background-position: center;
     backdrop-filter: blur(10px);
-    background: #ffffff6f;
+     background-color: #e5e5e5d8;
+     border: 2px solid #80dc7da5;
     padding: 10px;
     border-radius: 30px;
     width: 400px;
@@ -20,37 +20,35 @@
     }
 
 
-.login-box {
+    .login-box {
         text-align: center;
-        font-weight: bold;
+        font-family: ;
         font-size: 20px;
-}
-/*Button */
-.login-box button  {
+    }
+    .login-box h2{
+  font-family: 'Figtree', sans-serif;
+    }
+
+    .login-box button  {
         font-weight: bold;
         margin: 5px;
         width: 200px;
+
         padding: 5px;
         background-color: #308F4B;
-        border: 3px solid rgb(0, 0, 0);
-        border-radius:10px;
+        border: 1px solid rgb(0, 0, 0);
+        border-radius:5px;
 
-}
-.details{
+    }
+    .details{
         width: 200px;
         padding: 5px;
-        border: 3px solid rgb(0, 0, 0);
+        border: 1px solid rgb(0, 0, 0);
         border-radius: 5px;
-}
-
- #email{
-        width: 200px;
-        padding: 5px;
-        border: 3px solid rgb(0, 0, 0);
-        border-radius: 5px;
-        
     }
 
+
+    /* Registration styles */
 
 .register_container {
     display: flex;
