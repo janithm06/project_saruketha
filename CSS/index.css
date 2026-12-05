@@ -23,6 +23,15 @@
 }
 
 
+.brand{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+font-size: 25px;
+font-weight: bold;
+color: #2e8b3d;
+text-decoration: none;
+
+}
+
 
 .nav-links {
     display: flex;
@@ -41,6 +50,7 @@
     border-radius: 10px;
     padding: 8px;
     transition: color 0.3s ease, border 0.3s ease;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
 .nav-links a:hover {
@@ -50,23 +60,19 @@
     padding: 8px;
 }
 
-.nav-links a.login {
+.nav-links a.login,.nav-links a.register {
     background-color: #308F4B;
     color: #ffffff;
     padding: 8px 16px;
 }
 
-.nav-links a.login:hover {
+.nav-links a.login:hover,.nav-links a.register:hover {
     border: 2px solid #ffffff;
     border-radius: 10px;
     padding: 8px 16px;
 }
 
-.nav-links a.register {
-    background-color: #ffffff;
-    color: #308F4B;
-    padding: 8px 16px;
-}
+
 /* home */
 
 .homeBanner {
