@@ -78,3 +78,85 @@ text-decoration: none;
     border-radius: 10px;
     padding: 8px 16px;
 }
+
+
+/* about page */
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #1f1f1f;
+}
+
+.about-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+
+h1 {
+
+    color: #2e8b3d;
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.title-box {
+    background-color: #ffffffe6;
+    border: 2px solid #80dc7da5;
+    border-radius: 15px;
+    padding: 20px 30px;
+    
+}
+
+/* Main table */
+.about-table {
+    width: 100%;
+    border-spacing: 20px;
+    background-color: #e5e5e500;
+}
+
+.about-table td {
+    border: 1px solid #80dc7da5;
+    background-color: #ffffffe6;
+    border-radius: 15px;
+    padding: 18px 22px;
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Left column: the topic names */
+.about-table th {
+    border-radius: 15px;
+    font-size: 20px;
+    width: 25%;
+    background-color: #308F4B;
+    color: #ffffff;
+}
+
+.about-table ul,
+.about-table ol {
+    padding-left: 22px;
+}
+
+/* Small table for the team */
+.team-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.team-table th,
+.team-table td {
+    border: 1px solid #308F4B;
+    padding: 8px 12px;
+    font-size: 16px;
+}
+
+.team-table th {
+    background-color: #e8f5ec;
+    color: #1f1f1f;
+    width: auto;
+}
+
