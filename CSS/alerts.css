@@ -145,9 +145,10 @@ body {
     text-align: center;
 }
 
-.alert-table td.high   { background-color: #c62828; }   /* red = act now */
-.alert-table td.medium { background-color: #b45309; }   /* orange = be careful */
-.alert-table td.info   { background-color: #308F4B; }   /* green = information */
+.alert-table td.high   { background-color: #c62828; }  
+.alert-table td.medium { background-color: #b45309; }  
+.alert-table td.info   { background-color: #308F4B; } 
+
 
 .alert-table td.type {
     font-weight: bold;
