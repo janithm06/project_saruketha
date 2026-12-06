@@ -78,3 +78,106 @@ text-decoration: none;
     border-radius: 10px;
     padding: 8px 16px;
 }
+
+/* alerts section */
+
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #1f1f1f;
+}
+
+.alerts-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* White box for the page title */
+.alert-title-box {
+    background-color: #ffffffe6;
+    border: 2px solid #80dc7da5;
+    border-radius: 15px;
+    padding: 20px 30px;
+    margin-bottom: 25px;
+}
+
+.alert-title-box h1 {
+    color: #2e8b3d;
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.alert-title-box p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* The alerts table */
+.alert-table {
+    text-align: center;
+    width: 100%;
+    border-spacing: 0 10px;          /* space between rows */
+    margin-bottom: 25px;
+}
+
+.alert-table th {
+    background-color: #308F4B;
+    color: #ffffff;
+    padding: 14px 16px;
+    text-align: center;
+    font-size: 17px;
+}
+
+.alert-table td {
+    background-color: #ffffffe6;
+    padding: 14px 16px;
+    font-size: 17px;
+    line-height: 1.5;
+    vertical-align: top;
+}
+
+/* Level cell: the colour shows how important the alert is */
+.alert-table td.level {
+    font-weight: bold;
+    color: #ffffff;
+    width: 90px;
+    text-align: center;
+}
+
+.alert-table td.high   { background-color: #c62828; }   /* red = act now */
+.alert-table td.medium { background-color: #b45309; }   /* orange = be careful */
+.alert-table td.info   { background-color: #308F4B; }   /* green = information */
+
+.alert-table td.type {
+    font-weight: bold;
+    color: #1f6d33;
+    width: 110px;
+}
+
+/* Contact box */
+.help-box {
+    background-color: #ffffffe6;
+    border: 2px solid #80dc7da5;
+    border-radius: 15px;
+    padding: 20px 30px;
+}
+
+.help-box h2 {
+    color: #2e8b3d;
+    margin-bottom: 10px;
+}
+
+.help-box ul {
+    padding-left: 22px;
+}
+
+.help-box li {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.help-box a {
+    color: #1f6d33;
+    font-weight: bold;
+}
