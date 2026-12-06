@@ -1,6 +1,5 @@
 
-// LOGIN FORM
-
+// Login form
 document.getElementById("loginForm")
 .addEventListener("submit", function(event) {
 
@@ -8,14 +7,12 @@ document.getElementById("loginForm")
     event.preventDefault();
 
     // Get email and password
-    let email = document.getElementById("email")
-                    .value.trim().toLowerCase();
-
+    let email = document.getElementById("email").value.trim().toLowerCase();
     let password = document.getElementById("password").value;
+
 
     // Get registered farmers and markets
     let farmers = JSON.parse(localStorage.getItem("farmers")) || [];
-
     let markets = JSON.parse(localStorage.getItem("markets")) || [];
 
     // Find farmer account
