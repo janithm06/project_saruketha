@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html>
+<head>
+  
+  <title>Supply Request - GoviSubha</title>
+  <link rel="stylesheet" href="CSS/request.css">
+  <link rel="icon" type="image/x-icon" href="Assests/favicon.jpg">
+</head>
+<body>
+
+   <header class="navbar" >
+    <div>
+       <a href="index.html" class="brand">GoviSubha</a> 
+    </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alerts.html">Alerts</a></li>
+            <li><a href="index.html#marketheading">Markets</a></li>
+            <li><a href="about.html" class="active">About Us</a></li>
+            <li><a href="farmer_login.html" class="login">Login</a></li>
+            <li><a href="farmer_register.html" class="register">Register</a></li>
+        </ul>
+    </header>
+  
+<main>
+  <div class="page">
+    <a class="back" href="markets.html">&larr; Back to all markets</a>
+
+    <div class="box">
+      <h1>Supply Request</h1>
+      <p>Tell the market what you can supply and where your farm is.</p>
+    </div>
+
+    <form id="requestForm">
+
+      
+      <div class="section">
+        <h2>About you</h2>
+        <div class="section-body">
+          <div class="row">
+            <div class="field">
+              <label>Full name</label>
+              <input type="text" required>
+            </div>
+            <div class="field">
+              <label>Telephone / WhatsApp</label>
+              <input type="tel" placeholder="07X XXX XXXX" required>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="section">
+        <h2>Where is your farm?</h2>
+        <div class="section-body">
+          <div class="row">
+            <div class="field">
+              <label>District</label>
+              <select required>
+                <option value="">Choose district</option>
+                <option>Ampara</option>
+                <option>Anuradhapura</option>
+                <option>Badulla</option>
+                <option>Batticaloa</option>
+                <option>Colombo</option>
+                <option>Galle</option>
+                <option>Gampaha</option>
+                <option>Hambantota</option>
+                <option>Jaffna</option>
+                <option>Kalutara</option>
+                <option>Kandy</option>
+                <option>Kegalle</option>
+                <option>Kilinochchi</option>
+                <option>Kurunegala</option>
+                <option>Mannar</option>
+                <option>Matale</option>
+                <option>Matara</option>
+                <option>Monaragala</option>
+                <option>Mullaitivu</option>
+                <option>Nuwara Eliya</option>
+                <option>Polonnaruwa</option>
+                <option>Puttalam</option>
+                <option>Ratnapura</option>
+                <option>Trincomalee</option>
+                <option>Vavuniya</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Nearest town or village</label>
+              <input type="text" required>
+            </div>
+            <div class="field">
+              <label>Farm address or landmark</label>
+              <input type="text" placeholder="e.g. 2 km past the temple">
+            </div>
+            <div class="field">
+              <label>Market you want to supply</label>
+              <select required>
+                <option value="">Choose market</option>
+                <option>Bandarawela</option>
+                <option>Dambulla</option>
+                <option>Embilipitiya</option>
+                <option>Keppetipola</option>
+                <option>Manning Market - Peliyagoda</option>
+                <option>Meegoda</option>
+                <option>Narahenpita</option>
+                <option>Nuwara Eliya</option>
+                <option>Thambuttegama</option>
+                <option>Veyangoda</option>
+                <option>Welisara</option>
+                <option>Vavuniya</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="section">
+        <h2>What can you supply?</h2>
+        <div class="section-body">
+
+          <div id="cropList">
+            <div class="crop">
+              <div class="row">
+                <div class="field">
+                  <label>Vegetable</label>
+                  <select required>
+                    <option value="">Choose vegetable</option>
+                    <option>Beans</option>
+                    <option>Carrot</option>
+                    <option>Cabbage</option>
+                    <option>Pumpkin</option>
+                    <option>Tomato</option>
+                    <option>Green Chillies</option>
+                    <option>Leeks</option>
+                    <option>Beetroot</option>
+                    <option>Potato</option>
+                    <option>Brinjal</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label>Quantity (kg)</label>
+                  <input type="number" min="1" required>
+                </div>
+                <div class="field">
+                  <label>Your price (LKR per kg)</label>
+                  <input type="number" min="1" required>
+                </div>
+              </div>
+              <button type="button" class="remove-btn" onclick="removeCrop(this)">Remove</button>
+            </div>
+          </div>
+
+          <button type="button" class="add-btn" onclick="addCrop()">+ Add another vegetable</button>
+        </div>
+      </div>
+
+      
+      <div class="section">
+        <h2>More details</h2>
+        <div class="section-body">
+          <div class="row">
+            <div class="field">
+              <label>Available from</label>
+              <input type="date" required>
+            </div>
+            <div class="field">
+              <label>How will it reach the market?</label>
+              <select required>
+                <option value="">Choose one</option>
+                <option>I will deliver it myself</option>
+                <option>Please collect it from my farm</option>
+                <option>Either works</option>
+              </select>
+            </div>
+          </div>
+          <label class="tick"><input type="checkbox"> Grown without chemical fertiliser or pesticide</label>
+          <div class="field">
+            <label>Anything else the market should know</label>
+            <textarea></textarea>
+          </div>
+        </div>
+      </div>
+
+      <button type="submit" class="send-btn">Send supply request</button>
+      
+    </form>
+  </div>
+</main>
+
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-about">
+    <div class="footer-brand">
+        <img src="Assests/favicon_bgr.png" alt="Govi Subha logo" class="my-image">
+        <h2>Govi Subha</h2>
+    </div>
+    <p>Smart Agriculture for a Better Future</p>
+</div>
+        <hr>
+
+        <div class="footer-links">
+            <div id="links">
+                <h3>Quick Links</h3>
+                <a href="#home">&gt; Home</a>
+                <a href="#summary">&gt; Summary</a>
+                <a href="#markets">&gt; Market</a>
+                <a href="request.html">&gt; Request</a>
+                <a href="about.html">&gt; About Us</a>
+            </div>
+
+            <div class="footer-academic">
+                <h3>Academic Details</h3>
+                <p>University:</p>
+                <h4>University of Ruhuna</h4>
+                <p>Department:</p>
+                <h4>Department of Computer Science</h4>
+            </div>
+        </div>
+        <hr>
+
+        <div class="footer-social">
+            <h3 id="follow">Follow Us</h3>
+            <div id="sbox">
+                <div class="social-box"><a href="#">Facebook</a></div>
+                <div class="social-box"><a href="#">Instagram</a></div>
+                <div class="social-box"><a href="#">LinkedIn</a></div>
+            </div>
+        </div>
+        <hr>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Govi Subha. All Rights Reserved.</p>
+            <p>University of Ruhuna | Department of Computer Science</p>
+        </div>
+
+    </div>
+</footer>
+
+  <script>
+    // Add another vegetable box (copy the first one)
+    function addCrop() {
+      var list = document.getElementById("cropList");
+      var copy = list.firstElementChild.cloneNode(true);
+
+      // clear the copied values
+      var inputs = copy.querySelectorAll("input, select");
+      for (var i = 0; i < inputs.length; i++) {
+        inputs[i].value = "";
+      }
+      list.appendChild(copy);
+    }
+
+    // Remove a vegetable box (always keep at least one)
+    function removeCrop(button) {
+      var list = document.getElementById("cropList");
+      if (list.children.length > 1) {
+        button.parentElement.remove();
+      }
+    }
+
+    // Send button
+    document.getElementById("requestForm").onsubmit = function (event) {
+      event.preventDefault();
+      document.getElementById("thanks").style.display = "block";
+    };
+  </script>
+
+</body>
+</html>

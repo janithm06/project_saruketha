@@ -1,0 +1,124 @@
+.footer {
+    background-color: #101c2b;
+    color: white;
+    padding-left: 20px;
+    padding-top: 0.1%;
+    padding-bottom: 0.1%;
+    font-family: Arial,sans-serif;
+    border-radius: 8px;
+}
+
+.my-image {
+    width: 80px;
+    height: 55px;
+    position: relative;
+    right: 22px;
+    top: 67px;
+}
+
+.footer h2 {
+    color: #22c55e;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 28px;
+    margin-left: 50px;
+    margin-bottom: 8px;
+}
+
+.footer-about {
+    padding-bottom: 6px;
+}
+
+.footer-about p {
+    color: #bdc9d5;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+hr {
+    border: none;
+    height: 1.2px;
+    background-color: #505173;
+}
+.footer-links {
+    display: flex;
+    gap: 500px;
+    padding-bottom: 18px;
+}
+
+.footer h3 {
+    color: #939bf5;
+    font-size: 19px;
+    padding-bottom: 8px;
+}
+
+.footer a {
+    color: #bdc9d5;
+    font-size: 14.5px;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+#links a:hover {
+    color: #22c55e;
+    padding-left: 5px;
+}
+
+#links a:active {
+    color: red;
+}
+
+.footer-academic p {
+    color: #9caebe;
+    font-size: 14px;
+}
+
+.footer-academic h4 {
+    color: white;
+    font-size: 16px;
+}
+
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding-bottom: 25px;
+}
+
+#follow {
+    margin-bottom: 4px;
+}
+
+#sbox {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.social-box {
+    background-color: #26394D;
+    padding: 12px 18px;
+    width: 120px;
+    border-radius: 8px;
+    text-align: center;
+    transition: 0.5s;
+}
+
+.footer-social a {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.social-box:hover {
+    background-color: #22c55e;
+}
+
+.social-box:active {
+    background-color: red;
+}
+
+.footer-bottom {
+    color: #9caebe;
+    font-size: 13px;
+    text-align: center;
+}
