@@ -31,7 +31,7 @@ body {
 
 
 .brand{
-  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 font-size: 25px;
 font-weight: bold;
 color: #2e8b3d;
@@ -139,24 +139,3 @@ h1 {
 .about-table ol {
     padding-left: 22px;
 }
-
-/* Small table for the team */
-.team-table {
-    width: 100%;
-    border-collapse: collapse;
-    background-color: #ffffff;
-}
-
-.team-table th,
-.team-table td {
-    border: 1px solid #308F4B;
-    padding: 8px 12px;
-    font-size: 16px;
-}
-
-.team-table th {
-    background-color: #e8f5ec;
-    color: #1f1f1f;
-    width: auto;
-}
-
